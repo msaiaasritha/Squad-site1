@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.zoo-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f6f6f6;
+}
+
+.animal-card {
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  background-color: #b1e2e9;
+}--
+#elephant {
+  background-color: #b8e1c0; 
+}
+.tiger {
+  background-color: #ffe5e5; 
+}
+ul {
+  margin-left: 18px;
+  margin-bottom: 8px;
+}
+li {
+  margin-bottom: 5px;
+}
+h3 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.animal-card a {
+  text-decoration: none;
+  color: #007BFF;
+  font-weight: bold;
+}
+.animal-card a:hover {
+  color: #ff5722;
+  text-decoration: underline;
+}

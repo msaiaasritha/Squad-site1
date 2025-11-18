@@ -1,0 +1,19 @@
+table {
+    width:100%;
+    border-collapse: collapse;
+    font-family: Arial;
+}
+
+th, td {
+    border: 1px solid #0f0c0c;
+    padding: 8px;
+    text-align: center;
+}
+
+th{
+    background-color: aquamarine;
+}
+
+td{
+    background-color: rgb(111, 105, 146);
+}
